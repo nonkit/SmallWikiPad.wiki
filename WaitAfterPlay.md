@@ -4,7 +4,7 @@ Wait after Sound.PlayXXXAndWait() on browser with Silverlight environment.  Beca
 delay = "first=30;BellRing=1950;Chime=2780;Chimes=810;Click=200;"
 Sound.PlayBellRingAndWait()
 If silverlight Then
-  Program.Delay(delay["first"](_first_) + delay["BellRing"](_BellRing_))
+  Program.Delay(delay["first"] + delay["BellRing"])
 EndIf
 ```
 ## See Also
