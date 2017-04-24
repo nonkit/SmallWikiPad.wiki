@@ -1,6 +1,6 @@
 # Group Array Specification
 
-Version 4 (DRAFT)
+Version 4 (DRAFT)<br>
 Nonki Takahashi
 
 ## Purpose
