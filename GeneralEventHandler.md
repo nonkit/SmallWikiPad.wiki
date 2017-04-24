@@ -1,6 +1,6 @@
 # GeneralEventHandler
 Try to use general event handler such like:
-{{
+```
 GraphicsWindow.MouseDown = OnMouseDown
 While "True"
   If mouseDown Then
@@ -15,10 +15,10 @@ Sub OnMouseDown
   dy = GraphicsWindow.MouseY
   mouseDown = "True"
 EndSub
-}}
-{{
+```
+```
 Sub OnKeyDown
   keyDown = "True"
 EndSub
-}}
+```
 ----

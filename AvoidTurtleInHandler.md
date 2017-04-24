@@ -1,6 +1,6 @@
 # AvoidTurtleInHandler
 Use
-{{
+```
 Turtle.Show()
 GraphicsWindow.KeyDown = OnKeyDown
 While "True"
@@ -17,9 +17,9 @@ Sub OnKeyDown
   key = GraphicsWindow.LastKey
   keyDown = "True"
 EndSub
-}}
+```
 instead of
-{{
+```
 Turtle.Show()
 GraphicsWindow.KeyDown = OnKeyDown
 Sub OnKeyDown
@@ -27,7 +27,7 @@ Sub OnKeyDown
     Turtle.TurnRight()
   EndIf
 EndSub
-}}
+```
 ## Other Resources
-[Small Basic Known Issue: 25669 - Turtle Operations in Event Handlers Cause Browser Hang Up in Remote](http://social.technet.microsoft.com/wiki/contents/articles/25669.small-basic-known-issue-25669-turtle-operations-in-event-handlers-cause-browser-hang-up-in-remote.aspx) (TechNet Wiki)
+- [Small Basic Known Issue: 25669 - Turtle Operations in Event Handlers Cause Browser Hang Up in Remote](http://social.technet.microsoft.com/wiki/contents/articles/25669.small-basic-known-issue-25669-turtle-operations-in-event-handlers-cause-browser-hang-up-in-remote.aspx) (TechNet Wiki)
 ----

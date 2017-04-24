@@ -1,6 +1,6 @@
-# RoundToGetPixel
+﻿# RoundToGetPixel
 Use following workaround to avoid GetPixel issue on browser with Silverlight environment.
-{{
+```
 x = GraphicsWindow.MouseX
 y = GraphicsWIndow.MouseY
 If silverlight Then
@@ -9,7 +9,7 @@ If silverlight Then
 EndIf
 color = GraphicsWindow.GetPixel(x, y)
 SB_ColorWorkaround()
-}}
+```
 ## See Also
 * [SilverlightFlag](SilverlightFlag)
 * [SkipAlpha](SkipAlpha)

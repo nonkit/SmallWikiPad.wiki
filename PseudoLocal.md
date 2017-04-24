@@ -1,6 +1,6 @@
 # Pseudo Local
 Save variables for local use in subroutines like following manner.
-{{
+```
 Sub Factorial
   ' param n
   ' return f
@@ -11,4 +11,4 @@ Sub Factorial
   EndFor
   i = Stack.PopValue("local")
 EndSub
-}}
+```

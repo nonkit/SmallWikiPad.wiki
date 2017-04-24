@@ -1,6 +1,6 @@
 # SilverlightFlag
 Use flag **silverlight** to distinguish whether on browser with Silverlight or desktop environment.
-{{
+```
 Sub SB_Workaround
   ' Small Basic | Workaround for Silverlight
   ' returns silverlight - "True" if in remote
@@ -12,7 +12,7 @@ Sub SB_Workaround
     silverlight = "False"
   EndIf
 EndSub
-}}
+```
 ## See Also
 * [AvoidSmall](AvoidSmall)
 * [AvoidPropertyBreak](AvoidPropertyBreak)

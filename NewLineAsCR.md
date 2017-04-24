@@ -1,6 +1,6 @@
 # NewLineAsCR
 Use following workaround to avoid new line missing issue on browser with Silverlight environment.
-{{
+```
 CR = Text.GetCharacter(13)
 LF = Text.GetCharacter(10)
 Sub GetLine
@@ -19,7 +19,7 @@ Sub GetLine
     p = Text.GetLength(buf) + 1
   EndIf
 EndSub
-}}
+```
 # Other Resources
 * [Small Basic Known Issue: 23589 - Controls.GetTextBoxText() Returns CR+LF as Newline from Multi-Line Text Box in Local but CR in Remote](http://social.technet.microsoft.com/wiki/contents/articles/22108.small-basic-known-issue-22108-viewport-of-graphicswindow-is-narrower-and-sometimes-resized-in-remote.aspx) (TechNet Wiki)
 ----

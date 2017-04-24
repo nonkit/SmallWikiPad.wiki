@@ -1,7 +1,6 @@
-# SBDoc
+﻿# SBDoc
 Write comments that can be the input for SBDoc or Program DB.
-
-{{
+```
 ' Small Wiki Pad
 ' Version 0.31a
 ' Copyright © 2015 Nonki Takahashi.  The MIT License.
@@ -13,7 +12,7 @@ Sub Shapes_Init
   ' return shX, shY - current position of shapes
   ' return shape - array of shapes
 EndSub
-}}
+```
 ## See Also
 * [PseudoClass](PseudoClass)
 ## Other Resources

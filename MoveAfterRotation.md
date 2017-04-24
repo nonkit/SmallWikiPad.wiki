@@ -1,6 +1,6 @@
 # MoveAfterRotation
 Move triangle and line to appropriate position after rotation for avoiding rotation at corner issue on browser with Silverlight environment.
-{{
+```
 ' x, y - triangle position
 ' width, height - size of triangle
 ' angle - rotate angle
@@ -17,7 +17,7 @@ If silverlight Then
   _oy = oy - (_cy - cy)
   Shapes.Move(tri, _ox, _oy)
 EndIf
-}}
+```
 ## See Also
 * [SilverlightFlag](SilverlightFlag)
 ## Other Resources
