@@ -16,5 +16,5 @@ EndSub
 ## See Also
 * [PseudoClass](PseudoClass)
 ## Other Resources
-* [SBDoc Comment](https://programdbsb.codeplex.com/wikipage?title=SBDoc%20Comment&referringTitle=Documentation)
+* [SBDoc Comment](/ProgramDB/wiki/SBDoc-Comment)
 ----
