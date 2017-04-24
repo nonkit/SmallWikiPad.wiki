@@ -16,5 +16,5 @@ EndSub
 ## See Also
 * [PseudoClass](PseudoClass)
 ## Other Resources
-* [SBDoc Comment](/ProgramDB/wiki/SBDoc-Comment)
+* [SBDoc Comment](/nonkit/ProgramDB/wiki/SBDoc-Comment)
 ----
