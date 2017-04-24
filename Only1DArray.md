@@ -2,14 +2,14 @@
 Use only 1D arrays (not 2D or more).  Because 2D or more arrays don't  work properly in Visual Basic code generated with [Graduate] command.
 ## Sample Code
 ```
-shp = shape[i](i)
-shp["x"](_x_)(_x_) = shp["x"](_x_)(_x_) + deltaX
-shp["y"](_y_)(_y_) = shp["y"](_y_)(_y_) + deltaY
-shape[i](i) = shp
+shp = shape[i]
+shp["x"] = shp["x"] + deltaX
+shp["y"] = shp["y"] + deltaY
+shape[i] = shp
 ```
 instead of
 ```
-shape[i](i)(i)["x"](_x_)(_x_) = shape[i](i)(i)["x"](_x_)(_x_) + deltaX
-shape[i](i)(i)["y"](_y_)(_y_) = shape[i](i)(i)["y"](_y_)(_y_) + deltaY
+shape[i]["x"] = shape[i]["x"] + deltaX
+shape[i]["y"] = shape[i]["y"] + deltaY
 ```
 ----
