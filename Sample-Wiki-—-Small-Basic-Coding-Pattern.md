@@ -1,3 +1,5 @@
+[Documentation](Documentation) > Sample Wiki - Small Basic Coding Patterns
+
 # Sample Wiki - Small Basic Coding Patterns
 
 This is a Wiki document describes about coding patterns for a programming language Microsoft Small Basic.  Each pattern has a name as listed below.
