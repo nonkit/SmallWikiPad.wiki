@@ -1,3 +1,5 @@
+[Documentation](Documentation) > Group Array Specification
+
 # Group Array Specification
 
 Version 4 (DRAFT)<br>
