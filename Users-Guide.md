@@ -1,3 +1,5 @@
+[Documentation](Documentation) > Users Guide
+
 Small Wiki Pad
 # Users Guide
 Version 3
