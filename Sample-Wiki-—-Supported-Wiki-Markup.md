@@ -1,29 +1,29 @@
 # Sample Wiki - Supported Wiki Markup
-This markup is a subset of the CodePlex Wiki markup.
+This markup is a subset of the GitHub Wiki markup.
 
 ## Source
 ```
-**bold**
-_italics_
-+underline+
-! Heading 1
-!! Heading 2
-!!! Heading 3
-* Bullet List
-** Bullet List 2
+**bold**<br>
+_italics_<br>
+# Heading 1
+## Heading 2
+### Heading 3
+- Bullet List
+   - Bullet List 2
 
-# Number List
-## Number List 2
-[image:Turtle.png]
-||Table Heading 1||Table Heading 2||
+1. Number List
+   1. Number List 2
+![](Turtle.png)
+
+|Table Heading 1|Table Heading 2|
+|---|---|
 |Row 1-Cell 1|Row-1-Cell 2|
 |Row 2-Cell 1|Row-2-Cell 2|
-----
+___
 ```
 ## Rendered
 **bold**<br>
 _italics_<br>
-<u>underline</u>
 # Heading 1
 ## Heading 2
 ### Heading 3
@@ -33,10 +33,10 @@ _italics_<br>
 1. Number List
    1. Number List 2
 
-[[https://github.com/nonkit/SmallWikiPad/wiki/Sample Wiki - Supported Wiki Markup_Turtle.png]]
+![](https://github.com/nonkit/SmallWikiPad/wiki/Sample%20Wiki%20-%20Supported%20Wiki%20Markup_Turtle.png)
 
 |Table Heading 1|Table Heading 2|
 |---|---|
 |Row 1-Cell 1|Row-1-Cell 2|
 |Row 2-Cell 1|Row-2-Cell 2|
-----
+___
