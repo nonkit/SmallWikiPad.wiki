@@ -8,6 +8,6 @@
 - [Group Array Specification](Group-Array-Specification)
 
 # OTHER RESOURCES
-- [Markdown Basics](https://help.github.com/articles/markdown-basics/) (for README.md / GitHub Help)
+- [Basic writing and formatting syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/) (GitHub Help)
 
 ---
