@@ -2,11 +2,11 @@
 
 # Shape Array Specification
 
-Version 19<br>
+Version 2.0.1<br>
 Nonki Takahashi
 
 ## Purpose
-This specification defines the shape array in Microsoft Small Basic programming language.  The typical application of the shape array is the [Shapes editor](http://shapesinsmallbasic.codeplex.com/).
+This specification defines the shape array in Microsoft Small Basic programming language.  The typical application of the shape array is the [Shapes editor](https://github.com/nonkit/Shapes).
 
 ## Definitions
 This specification defines the data format of the shapes array and subroutines to manipulate the array.
@@ -40,14 +40,19 @@ In the shape array, following indices are used.
 These functions are read only and converted other functions above.
 
 * **func** - **trap** (trapezoid) and **hex** (hexagon).
-* **ratio** - relative x position per height for the top left vertex.
-![](Shape Array Specification_hexagon.PNG) 
+* **ratio** - relative x position per height for the top left vertex.<br>
+![hexagon](https://github.com/nonkit/SmallWikiPad/wiki/Shape%20Array%20Specification_hexagon.PNG) 
 
 ### Subroutines
-* **Shapes_Init** - initializes the shape array and the offset **shX** and **shY**.
-* **Shapes_Add** - adds the shapes indicated with indices between **iMin** and **iMax**. 
-* **Shapes_Convert** - converts virtual functions to functions between **iMin** and **iMax**.  Then returns new **iMax**.
-* **Shapes_Flip** - flips the shapes horizontally with indices between **iMin** and **iMax**.
-* **Shapes_Move** - moves the shapes indicated with indices between **iMin** and **iMax** to (**x**, **y**).
-* **Shapes_Rotate** - rotates the shapes indicated with indices between **iMin** and **iMax** by **angle**.
-----
+- **Shapes_Init** - initializes the shape array and the offset **shX** and **shY**.
+- **Shapes_Convert** - converts virtual functions to functions between **iMin** and **iMax**.  Then returns new **iMax**.
+- **Group_Add** - adds the shapes as a group with a **name**.
+- **Group_Flip** - flips a group of shapes horizontally.
+- **Group_Hide** - hides a group of shapes.
+- **Group_Move** - moves a group of shapes to (**x**, **y**).
+- **Group_Remove** - removes a group of shapes.
+- **Group_Rotate** - rotates a group of shapes by **angle**.
+- **Group_Show** - shows a group of shapes.
+___
+## See Also
+- [Group Array Specification](Group-Array-Specification)
