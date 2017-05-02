@@ -30,6 +30,7 @@ The name of the array is **group**.
 
 ### Subroutines
 - **Group_Add** - add shapes as a group
+- **Group_Flip** - flip the group
 - **Group_Hide** - hide the group
 - **Group_Init** - initialize for group array
 - **Group_Move** - move the group
