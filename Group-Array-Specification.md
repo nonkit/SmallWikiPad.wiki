@@ -38,6 +38,10 @@ The name of the array is **group**.
 - **Group_Rotate** - rotate the group (from center or given point)
 - **Group_Show** - show the group
 - **Group_Zoom** - zoom the group
+
+### Known Issues
+1. Text can't be flipped correctly.
+1. x, y, width, height properties are not accurate if there are rotated shapes.
 ___
 Copyright (c) 2015-2017 Nonki Takahashi.  All rights reserved.
 
