@@ -43,6 +43,7 @@ The name of the array is **group**.
 1. Text can't be flipped correctly.
 1. x, y, width, height properties are not accurate if there are rotated shapes.
 ___
+## See Also
+- [Shape Array Specification](Shape-Array-Specification)
+___
 Copyright (c) 2015-2017 Nonki Takahashi.  All rights reserved.
-
-----
