@@ -2,7 +2,7 @@
 
 # Group Array Specification
 
-Version 0.4.1 (DRAFT)<br>
+Version 0.4.1<br>
 Nonki Takahashi
 
 ## Purpose
