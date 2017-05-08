@@ -2,7 +2,7 @@
 
 # Shape Array Specification
 
-Version 2.0.2<br>
+Version 2.0.3<br>
 Nonki Takahashi
 
 ## Purpose
@@ -52,6 +52,7 @@ These functions are read only and converted other functions above.
 ### Subroutines
 - **Shapes_Init** - initializes the shape array and the offset **shX** and **shY**.
 - **Shapes_Convert** - converts virtual functions to functions between **iMin** and **iMax**.  Then returns new **iMax**.
+- **Shapes_CalcWidthAndHeight** - (internal use only) calculates total width and height of shapes.
 - **Group_Add** - adds the shapes as a group with a **name**.
 - **Group_Flip** - flips a group of shapes horizontally.
 - **Group_Hide** - hides a group of shapes.
