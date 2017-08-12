@@ -9,6 +9,7 @@
 
 # OTHER RESOURCES
 - [Basic writing and formatting syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/) (GitHub Help)
+- [Markdown:Syntax](https://daringfireball.net/projects/markdown/syntax) (DARLING FIREBALL)
 - [About Scroll Bars](https://msdn.microsoft.com/en-us/library/windows/desktop/bb787527(v=vs.85).aspx) (MSDN)
 
 ---
