@@ -1,7 +1,7 @@
 [Documentation](Documentation) > Sample Wiki - Supported Wiki Markdown
 
 # Sample Wiki - Supported Wiki Markdown
-This markup is a subset of the GitHub Wiki markup.
+This markup is a subset of the GitHub Wiki markdown.
 
 ## Source
 ```
