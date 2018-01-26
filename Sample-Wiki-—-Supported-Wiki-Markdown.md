@@ -1,6 +1,6 @@
-[Documentation](Documentation) > Sample Wiki - Supported Wiki Markup
+[Documentation](Documentation) > Sample Wiki - Supported Wiki Markdown
 
-# Sample Wiki - Supported Wiki Markup
+# Sample Wiki - Supported Wiki Markdown
 This markup is a subset of the GitHub Wiki markup.
 
 ## Source
