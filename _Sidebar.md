@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Documentation](Documentation)
-   - FOR USER
-      - TBD
-   - FOR DEVELOPER
-      - [Small Basic Coding Pattern](Small-Basic-Coding-Pattern)
+   - FOR USE
+      - [Users Guide](Users-Guide)
+   - FOR DEVELOPMENT
+      - Sample Wiki - [Small Basic Coding Pattern](Small-Basic-Coding-Pattern)
   
