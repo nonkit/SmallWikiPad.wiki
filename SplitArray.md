@@ -12,4 +12,6 @@ Because SBO 1.0 doesn't initialize variable `param` above as an array but a text
 
 # See Also
 - [ArrayInit](ArrayInit)
+
+# Other Resources
 - [SBO_SplitParam](https://gist.github.com/nonkit/abf5b28e0ca38772c9467dff3bb796d3) (GitHub Gist)
