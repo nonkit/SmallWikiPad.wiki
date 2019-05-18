@@ -24,6 +24,10 @@ This is a Wiki document describes about coding patterns for a programming langua
 * [SBDFlag](SBDFlag)
 * [MoveRotatedLine](MoveRotatedLine)
 
+### SBO Pattern
+* [SBOFlag](SBOFlag)
+* [SplitArray](SplitArray)
+
 ### Silverlight Pattern
 * [AvoidImageList](AvoidImageList)
 * [AvoidPropertyBreak](AvoidPropertyBreak)
