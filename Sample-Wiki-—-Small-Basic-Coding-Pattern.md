@@ -67,6 +67,7 @@ This is a Wiki document describes about coding patterns for a programming langua
 * [IndentByIDE](IndentByIDE)
 * [NormalizeExpression](NormalizeExpression)
 * [ShortenLine](ShortenLine)
+* [NullLineAfterEndSub](NullLineAfterEndSub)
 
 ### Naming Pattern
 * [CamelVar](CamelVar)
@@ -90,7 +91,7 @@ This is a Wiki document describes about coding patterns for a programming langua
 * [ShortenLine](ShortenLine)
 * [UpperConst](UpperConst)
 
-## Structured Pattern 
+### Structured Pattern 
 * [AvoidGoto](AvoidGoto)
 * [PseudoExit](PseudoExit)
 * [SubForSameCode](SubForSameCode)
