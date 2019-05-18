@@ -5,8 +5,10 @@ This markdown is a subset of the GitHub Wiki markdown.
 
 ## Source
 ```
-**bold**<br>
-_italics_<br>
+**bold**
+
+_italics_
+
 # Heading 1
 ## Heading 2
 ### Heading 3
@@ -25,8 +27,10 @@ _italics_<br>
 ___
 ```
 ## Rendered
-**bold**<br>
-_italics_<br>
+**bold**
+
+_italics_
+
 # Heading 1
 ## Heading 2
 ### Heading 3
