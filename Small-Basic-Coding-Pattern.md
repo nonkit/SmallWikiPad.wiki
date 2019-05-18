@@ -26,6 +26,7 @@ This is a Wiki document describes about coding patterns for a programming langua
 
 ### SBO Pattern
 * [SBOFlag](SBOFlag)
+* [ReadGraphicsWindowSize](ReadGraphicsWindowSize)
 * [SplitArray](SplitArray)
 
 ### Silverlight Pattern
