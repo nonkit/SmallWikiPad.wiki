@@ -15,5 +15,5 @@ GraphicsWindow.Height = gh
 ```
 for Small Basic Online v1.0 public preview (SBO 1.0).  Because `GraphicsWindow.Width` and `GraphicsWindow.Height` in SBO 1.0 are read only.  This pattern is trade-off with **AvoidResize** pattern.
 
-# See Also
+## See Also
 - [AvoidResize](AvoidResize)
