@@ -2,7 +2,7 @@
 
 # SplitArray
 
-For Small Basic Online (SBO) v1.0 public preview, such as **SBO_SplitParam** is needed after array initialization with **ArrayInit** pattern.
+For Small Basic Online v1.0 public preview (SBO 1.0), such as **SBO_SplitParam** is needed after array initialization with **ArrayInit** pattern.  Because SBO 1.0 doesn't initialize variable **param** below as an array but a text. 
 
 ```
 param = "col=10;row=10;text=Hello World;"
