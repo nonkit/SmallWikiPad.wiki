@@ -8,7 +8,7 @@ param = "col=10;row=10;text=Hello World;"
 SBO_SplitParam()
 TextWriteAt()
 ```
-Because SBO 1.0 doesn't initialize variable **param** below as an array but a text. 
+Because SBO 1.0 doesn't initialize variable **param** above as an array but a text. 
 
 # See Also
 - [ArrayInit](ArrayInit)
