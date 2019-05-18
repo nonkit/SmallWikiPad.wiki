@@ -1,3 +1,4 @@
+[Design Pattern](Design-Pattern) > DebugPattern
 # DebugPattern
 Use following patterns for debug.
 * [TitleForDebug](TitleForDebug)
