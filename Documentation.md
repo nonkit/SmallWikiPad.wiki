@@ -3,7 +3,7 @@
 
 # FOR DEVELOPMENT
 - [Sample Wiki - Supported Wiki Markdown](Sample-Wiki-—-Supported-Wiki-Markdown)
-- [Sample Wiki - Small Basic Coding Pattern](Sample-Wiki-—-Small-Basic-Coding-Pattern)
+- Sample Wiki - [Small Basic Coding Pattern](Small-Basic-Coding-Pattern)
 - [Shape Array Specification](https://github.com/nonkit/Shapes/wiki/Shape-Array-Specification)
 - [Group Array Specification](https://github.com/nonkit/Anime/wiki/Group-Array-Specification)
 
